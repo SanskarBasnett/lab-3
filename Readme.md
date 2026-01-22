@@ -31,8 +31,8 @@ project-folder/
 ├── login.png
 ├── dashboard.png
 └── list.png
-## Screenshots
 
+## Screenshots
 ### Home Page
 ![Home Page](images/home.png)
 
@@ -44,4 +44,3 @@ project-folder/
 
 ### Student List Page
 ![Student List Page](images/list.png)
-
